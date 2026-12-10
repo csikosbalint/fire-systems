@@ -82,6 +82,7 @@ export default function DisciplineTrackerTable({
         <TableHeader>
           <TableRow>
             <TableHead>Start Date</TableHead>
+            <TableHead>Alert Date</TableHead>
             <TableHead className="text-right">End Date</TableHead>
             <TableHead>Ticker</TableHead>
             <TableHead className="text-right">Held</TableHead>
@@ -114,6 +115,7 @@ export default function DisciplineTrackerTable({
             return (
               <TableRow key={pivot.id}>
                 <TableCell>{holding?.startDate ?? (isLoading ? 'Loading' : 'Unavailable')}</TableCell>
+                <TableCell>{holding?.alertDate ?? (isLoading ? 'Loading' : 'Unavailable')}</TableCell>
                 <TableCell className="text-right text-muted-foreground">
                   {holding?.endDate ?? (isLoading ? 'Loading' : 'Unavailable')}
                 </TableCell>

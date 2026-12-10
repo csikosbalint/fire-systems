@@ -14,6 +14,7 @@ export type PricePoint = {
 
 export type HoldingPeriod = {
   pivot: TrackerPivot
+  alertDate: string
   startDate: string
   endDate: string
   startValue: number
