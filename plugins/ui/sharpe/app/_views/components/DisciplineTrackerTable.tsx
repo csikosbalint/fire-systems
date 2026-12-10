@@ -180,7 +180,7 @@ export default function DisciplineTrackerTable({
         {calculation.summary && (
           <TableFooter>
             <TableRow>
-              <TableCell colSpan={4}>Total</TableCell>
+              <TableCell colSpan={5}>Total</TableCell>
               <TableCell className="text-right">
                 {currency.format(calculation.summary.currentValue)}
               </TableCell>

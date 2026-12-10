@@ -58,7 +58,7 @@ function calculateSchedule(
 
     holdings.push({
       pivot,
-      alertDate: orderedPivots[index].alertDate ?? 'no',
+      alertDate: orderedPivots[index].alertDate ?? 'No Alert',
       startDate: purchase.date,
       endDate: exit.date,
       startValue,
