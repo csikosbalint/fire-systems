@@ -58,6 +58,7 @@ function calculateSchedule(
 
     holdings.push({
       pivot,
+      alertDate: orderedPivots[index].alertDate ?? 'no',
       startDate: purchase.date,
       endDate: exit.date,
       startValue,
@@ -93,6 +94,7 @@ export function calculateTracker(
   const delayComparisons = Object.fromEntries(
     actual.holdings.flatMap((holding, index) => {
       const alertDate = holding.pivot.alertDate
+      console.debug('Calculating delay comparison for pivot:', holding.pivot.id, 'with alert date:', alertDate)
       const previousHolding = actual.holdings[index - 1]
       // the delay affects the previous (already-closed) holding's exit, not this one
       if (!alertDate || !previousHolding) return []
